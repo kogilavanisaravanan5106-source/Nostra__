@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nostra</title>
+
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Montserrat Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <style>
+        * {
+            font-family: 'Montserrat', sans-serif;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Offer Bar -->
+    <div id="offerBar" class="bg-gray-900 text-white p-4 text-center relative">
+        <p class="text-2xl">
+            Sign Up and <b>GET 20% OFF</b> for your first Order
+        </p>
+
+        <!-- X button -->
+        <button id="closeOffer" class="absolute right-10 top-1/2 -translate-y-1/2 text-2xl cursor-pointer">
+            ✕
+        </button>
+    </div>
+
+    <!-- NAVBAR -->
+    <nav class="h-24 flex items-center justify-between px-5 sm:px-8 md:px-12">
+
+        <h1 class="text-3xl sm:text-4xl font-bold">
+            Nostra
+        </h1>
+
+
+        <ul class="hidden md:flex items-center gap-12 text-base lg:text-lg">
+
+            <li>
+                <a href="index.html" class="hover:text-gray-500">
+                    Home
+                </a>
+            </li>
+
+            <li>
+                <a href="#" class="hover:text-gray-500">
+                    New Arrival
+                </a>
+            </li>
+
+            <li>
+                <a href="#" class="hover:text-gray-500">
+                    Most Wanted
+                </a>
+            </li>
+
+            <li>
+                <a href="Collection.html" class="hover:text-gray-500">
+                    Collections
+                </a>
+            </li>
+
+            <li>
+                <a href="Contact.html" class="hover:text-gray-500">
+                    Contact Us
+                </a>
+            </li>
+
+        </ul>
+
+        <!-- MOBILE MENU -->
+        <button class="md:hidden text-3xl">
+            ☰
+        </button>
+    </nav>
+
+    <!-- Contact Section -->
+    <section class="bg-slate-800 mx-3 md:mx-52 my-5 rounded-lg px-8 md:px-24 py-16">
+
+        <h2 class="text-white text-3xl font-bold mb-7 text-center">
+            Contact Us
+        </h2>
+
+        <form id="contactForm">
+
+            <!-- Name -->
+            <div class="mb-5">
+                <label class="block text-white text-lg mb-3">
+                    Name:
+                </label>
+
+                <input type="text" id="name" class="w-full h-24 rounded-md px-4 outline-none">
+
+                <!-- Error message -->
+                <p id="nameError" class="text-red-400 mt-2 " style="display:none">
+                    Name is required
+                </p>
+            </div>
+
+
+            <!-- Email -->
+            <div class="mb-5">
+                <label class="block text-white text-lg mb-3" >
+                    Email:
+                </label>
+
+                <input type="text" id="email" class="w-full h-24 rounded-md px-4 outline-none">
+
+                <!-- Error message -->
+                <p id="emailError" class="text-red-400 mt-2 "style="display:none">
+                    Email is required
+                </p>
+            </div>
+
+
+            <!-- Message -->
+            <div class="mb-5">
+                <label class="block text-white text-lg mb-3">
+                    Message:
+                </label>
+
+                <textarea id="message" class="w-full h-40 rounded-md px-4 py-3 outline-none resize-none"></textarea>
+
+                <!-- Error message -->
+                <p id="messageError" class="text-red-400 mt-2 " style="display:none">
+                    Message is required
+                </p>
+            </div>
+
+
+            <button type="submit" class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-md text-lg">
+                Submit
+            </button>
+
+            <!-- Success -->
+            <p id="successMessage" class="text-green-400 mt-5 " style="display:none">
+                Form submitted successfully!
+            </p>
+
+        </form>
+
+    </section>
+
+    <!-- Newsletter Section -->
+
+    <section class="text-center py-16 px-5">
+
+        <h2 class="text-5xl font-bold mb-6">
+            Join our News Letter
+        </h2>
+
+        <p class="text-2xl mb-8">
+            Signup for our email newspaper to get exclusive discounts, updates, and more
+        </p>
+
+        <input type="email" class="w-full max-w-6xl h-14 border-2 border-gray-800 px-4 outline-none">
+
+        <div class="mt-6">
+            <button class="bg-gray-800 text-white px-4 py-3 rounded-xl text-2xl">
+                Subscribe →
+            </button>
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer class="bg-gray-900 text-white px-5 py-16">
+
+        <h2 class="text-5xl font-bold mb-6">
+            Nostra
+        </h2>
+
+        <p class="text-2xl max-w-7xl leading-relaxed mb-10">
+            The Standard chunk of Lorem ipsum used since the 1500s
+            is reproduced below for those interest
+        </p>
+
+        <!-- Social Media Icons -->
+        <div class="flex gap-12 text-4xl mb-10">
+
+            <i class="fa-brands fa-instagram"></i>
+
+            <i class="fa-brands fa-twitter"></i>
+
+            <i class="fa-brands fa-facebook"></i>
+
+        </div>
+
+        <p class="text-2xl">
+            @ 2023 Nostra.com
+        </p>
+
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+
+        var form = document.getElementById("contactForm")
+
+        var name = document.getElementById("name")
+        var email = document.getElementById("email")
+        var message = document.getElementById("message")
+
+        var nameError = document.getElementById("nameError")
+        var emailError = document.getElementById("emailError")
+        var messageError = document.getElementById("messageError")
+
+        var successMessage = document.getElementById("successMessage")
+
+
+        form.addEventListener("submit", function (event) {
+
+            event.preventDefault()
+
+            var isValid = true
+
+
+            // NAME
+            if (name.value.trim() === "") {
+
+                nameError.style.display = "block"
+                isValid = false
+
+            } else {
+
+                nameError.style.display = "none"
+
+            }
+
+
+            // EMAIL
+            if (email.value.trim() === "") {
+
+                emailError.style.display = "block"
+                isValid = false
+
+            } else {
+
+                emailError.style.display = "none"
+
+            }
+
+
+            // MESSAGE
+            if (message.value.trim() === "") {
+
+                messageError.style.display = "block"
+                isValid = false
+
+            } else {
+
+                messageError.style.display = "none"
+
+            }
+
+
+            // SUCCESS
+            if (isValid) {
+
+                successMessage.style.display = "block"
+
+            } else {
+
+                successMessage.style.display = "none"
+
+            }
+
+        })
+
+    </script>
+</body>
+
+</html>

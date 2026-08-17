@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nostra</title>
+
+   
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Montserrat Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <style>
+        * {
+            font-family: 'Montserrat', sans-serif;
+        }
+    </style>
+</head>
+
+<body>
+   <!-- Offer Bar -->
+<div id="offerBar" class="bg-gray-900 text-white p-4 text-center relative">
+    <p class="text-2xl">
+        Sign Up and <b>GET 20% OFF</b> for your first Order
+    </p>
+
+    <!-- X button -->
+    <button id="closeOffer"
+        class="absolute right-10 top-1/2 -translate-y-1/2 text-2xl cursor-pointer">
+        ✕
+    </button>
+</div>
+
+    <!-- NAVBAR -->
+    <nav class="h-24 flex items-center justify-between px-5 sm:px-8 md:px-12">
+
+        <h1 class="text-3xl sm:text-4xl font-bold">
+            Nostra
+        </h1>
+
+
+        <ul class="hidden md:flex items-center gap-12 text-base lg:text-lg">
+
+            <li>
+                <a href="index.html" class="hover:text-gray-500">
+                    Home
+                </a>
+            </li>
+
+            <li>
+                <a href="#Newarrival" class="hover:text-gray-500">
+                    New Arrival
+                </a>
+            </li>
+
+            <li>
+                <a href="#" class="hover:text-gray-500">
+                    Most Wanted
+                </a>
+            </li>
+
+            <li>
+                <a href="Collection.html" class="hover:text-gray-500">
+                    Collections
+                </a>
+            </li>
+
+            <li>
+                <a href="Contact.html" class="hover:text-gray-500">
+                    Contact Us
+                </a>
+            </li>
+
+        </ul>
+
+        <!-- MOBILE MENU -->
+        <button class="md:hidden text-3xl">
+            ☰
+        </button>
+
+    </nav>
+
+
+    <!-- HERO SECTION -->
+    <section class="relative mx-4 sm:mx-5 overflow-hidden rounded-lg h-400px sm:h-500px md:h-590px">
+
+        <!-- BACKGROUND IMAGE -->
+        <img src="images/silder-img.jpg">
+
+
+
+
+        <!-- LEFT ARROW -->
+        <button
+            class="absolute left-8 sm:left-12 top-1/2 -translate-y-1/2 text-white text-7xl sm:text-8xl font-light z-10 hover:scale-110 transition">
+            ‹
+        </button>
+
+
+        <!-- RIGHT ARROW -->
+        <button
+            class="absolute right-8 sm:right-12 top-1/2 -translate-y-1/2 text-white text-7xl sm:text-8xl font-light z-10 hover:scale-110 transition">
+            ›
+        </button>
+
+
+        <!-- HERO CONTENT -->
+        <div class="absolute inset-0 flex flex-col items-center justify-center text-white text-center px-5">
+
+            <h2 class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold leading-tight">
+                Level up your style with our
+            </h2>
+
+            <p class="mt-5 text-lg sm:text-xl font-bold">
+                Summer Collections
+            </p>
+
+            <button class="mt-5 bg-white text-black px-6 py-3 text-sm sm:text-base hover:bg-gray-200 transition">
+
+                Shop Now
+                <span class="text-xl ml-1">→</span>
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- Brands Section -->
+    <section class="px-4 sm:px-6 lg:px-8 mt-20 ">
+
+        <!-- Heading -->
+        <h2 class="text-2xl sm:text-3xl font-bold mb-10">
+            Brands
+        </h2>
+
+        <!-- Brands Container -->
+        <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-7 gap-8">
+
+            <!-- Puma -->
+            <div class="flex flex-col items-center gap-3">
+                <div class="text-5xl font-bold">
+                    Bē
+                </div>
+                <p class="text-xl sm:text-2xl">
+                    Puma
+                </p>
+            </div>
+
+            <!-- Adidas -->
+            <div class="flex flex-col items-center gap-3">
+                <div class="text-5xl font-bold">
+                    ◢
+                </div>
+                <p class="text-xl sm:text-2xl">
+                    Adidas
+                </p>
+            </div>
+
+            <!-- Simple -->
+            <div class="flex flex-col items-center gap-3">
+                <div class="text-5xl font-bold">
+                    ◕
+                </div>
+                <p class="text-xl sm:text-2xl">
+                    Simple
+                </p>
+            </div>
+
+            <!-- Leaves -->
+            <div class="flex flex-col items-center gap-3">
+                <div class="text-5xl">
+                    🍃
+                </div>
+                <p class="text-xl sm:text-2xl">
+                    Leaves
+                </p>
+            </div>
+
+            <!-- Behance -->
+            <div class="flex flex-col items-center gap-3">
+                <div class="text-5xl font-bold">
+                    Bē
+                </div>
+                <p class="text-xl sm:text-2xl">
+                    Behance
+                </p>
+            </div>
+
+            <!-- Twitch -->
+            <div class="flex flex-col items-center gap-3">
+                <div class="text-5xl">
+                    ♜
+                </div>
+                <p class="text-xl sm:text-2xl">
+                    Twitch
+                </p>
+            </div>
+
+            <!-- Leaves -->
+            <div class="flex flex-col items-center gap-3">
+                <div class="text-5xl">
+                    🍃
+                </div>
+                <p class="text-xl sm:text-2xl">
+                    Leaves
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= FEATURES ================= -->
+
+
+    <div class="flex mt-20 p-3 justify-between">
+        <h1 class="font-bold text-4xl">We provide Best Customer Experiences</h1>
+        <h3 class="text-2xl">|| We ensure that our customer have the best shopping experience</h3>
+    </div>
+
+    <!-- Card 1 -->
+    <section class="py-3 mt-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+        <div class="bg-gray-100 p-3 rounded-lg">
+
+            <i class="fa-regular fa-circle-check text-5xl mb-3"></i>
+
+            <h2 class="font-bold text-lg">
+                Original Products
+            </h2>
+
+            <p class="text-base mt-1">
+                Lorem, ipsum dolor sit amet consectetur adipisicing elit.
+                Porro, consequuntur.
+            </p>
+
+        </div>
+
+
+        <!-- Card 2 -->
+        <div class="bg-gray-100 p-3 rounded-lg">
+
+            <i class="fa-regular fa-face-smile text-5xl mb-3"></i>
+
+            <h2 class="font-bold text-lg">
+                Satisfaction Guarantee
+            </h2>
+
+            <p class="text-base mt-1">
+                Lorem, ipsum dolor sit amet consectetur adipisicing elit.
+                Porro, consequuntur.
+            </p>
+
+        </div>
+
+
+        <!-- Card 3 -->
+        <div class="bg-gray-100 p-3 rounded-lg">
+
+            <i class="fa-solid fa-wand-magic-sparkles text-5xl mb-3"></i>
+
+            <h2 class="font-bold text-lg">
+                New Arrival Everyday
+            </h2>
+
+            <p class="text-base mt-1">
+                Lorem, ipsum dolor sit amet consectetur adipisicing elit.
+                Porro, consequuntur.
+            </p>
+
+        </div>
+
+
+        <!-- Card 4 -->
+        <div class="bg-gray-100 p-3 rounded-lg">
+
+            <i class="fa-solid fa-truck-fast text-5xl mb-3"></i>
+
+            <h2 class="font-bold text-lg">
+                Fast & Free Shipping
+            </h2>
+
+            <p class="text-base mt-1">
+                Lorem, ipsum dolor sit amet consectetur adipisicing elit.
+                Porro, consequuntur.
+            </p>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= NEW ARRIVALS ================= -->
+
+    <section  id="Newarrival"   class="mt-24">
+
+        <h2 class="text-2xl md:text-3xl font-bold mb-10">
+            New Arrivals
+        </h2>
+
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 px-5">
+
+            <!-- Product 1 -->
+            <div class="relative h-365px rounded-lg overflow-hidden">
+
+                <img src="./images/dress1.jpg">
+
+                <div class="absolute inset-0 bg-black/40"></div>
+
+                <button
+                    class="absolute bottom-28 left-1/2 -translate-x-1/2 bg-white px-8 py-4 rounded-xl text-lg whitespace-nowrap">
+
+                    Shop Now
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </button>
+
+            </div>
+
+
+            <!-- Product 2 -->
+            <div class="relative h-365px rounded-lg overflow-hidden">
+
+                <img src="./images/dress2.jpg">
+
+                <div class="absolute inset-0 bg-black/40"></div>
+
+                <button
+                    class="absolute bottom-28 left-1/2 -translate-x-1/2 bg-white px-8 py-4 rounded-xl text-lg whitespace-nowrap">
+
+                    Shop Now
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </button>
+
+            </div>
+
+
+            <!-- Product 3 -->
+            <div class="relative h-365px rounded-lg overflow-hidden">
+
+                <img src="https://images.unsplash.com/photo-1603252109303-2751441dd157?w=600"
+                    class="w-full h-full object-cover" alt="Shirt">
+
+                <div class="absolute inset-0 bg-black/40"></div>
+
+                <button
+                    class="absolute bottom-28 left-1/2 -translate-x-1/2 bg-white px-8 py-4 rounded-xl text-lg whitespace-nowrap">
+
+                    Shop Now
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </button>
+
+            </div>
+
+
+            <!-- Product 4 -->
+            <div class="relative h-365px rounded-lg overflow-hidden">
+
+                <img src="https://images.unsplash.com/photo-1598033129183-c4f50c736f10?w=600"
+                    class="w-full h-full object-cover" alt="Shirt">
+
+                <div class="absolute inset-0 bg-black/40"></div>
+
+                <button
+                    class="absolute bottom-28 left-1/2 -translate-x-1/2 bg-white px-8 py-4 rounded-xl text-lg whitespace-nowrap">
+
+                    Shop Now
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="mt-20 px-4">
+
+        <h2 class="text-3xl font-bold mb-10">
+            Most Wanted
+        </h2>
+
+        <div class="relative">
+
+            <!-- LEFT ARROW -->
+            <button id="mostWantedPrev" class="absolute left-0 top-1/2 -translate-y-1/2 z-20
+                   bg-white border border-black rounded-full
+                   w-14 h-14 text-3xl">
+                ❮
+            </button>
+
+
+            <!-- SLIDER VIEW -->
+            <div class="overflow-hidden w-full">
+
+                <!-- SLIDER -->
+                <div id="mostWantedSlider" class="flex gap-6 transition-transform duration-500 ease-in-out">
+
+
+                    <!-- PRODUCT 1 -->
+                    <div class="product-card">
+
+                        <div class="relative bg-gray-100 rounded-lg overflow-hidden">
+
+                            <span class="absolute top-2 left-2 bg-red-600
+                                     text-white text-xl px-3 py-1
+                                     rounded-md z-10">
+                                sale
+                            </span>
+
+                            <img src="./images/dress1.jpg" alt="Product 1" class="product-image ">
+
+                            <button class="heart">
+                                ♡
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- PRODUCT 2 -->
+                    <div class="product-card">
+
+                        <div class="relative bg-gray-100 rounded-lg overflow-hidden">
+
+                            <span class="absolute top-2 left-2 bg-red-600
+                                     text-white text-xl px-3 py-1
+                                     rounded-md z-10">
+                                sale
+                            </span>
+
+                            <img src="./images/dress2.jpg" alt="Product 2" class="product-image">
+
+                            <button class="heart">
+                                ♡
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- PRODUCT 3 -->
+                    <div class="product-card">
+
+                        <div class="relative bg-gray-100 rounded-lg overflow-hidden">
+
+                            <span class="absolute top-2 left-2 bg-red-600
+                                     text-white text-xl px-3 py-1
+                                     rounded-md z-10">
+                                sale
+                            </span>
+
+                            <img src="./images/dress3.jpg" alt="Product 3" class="product-image">
+
+                            <button class="heart">
+                                ♡
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- PRODUCT 4 -->
+                    <div class="product-card">
+
+                        <div class="relative bg-gray-100 rounded-lg overflow-hidden">
+
+                            <span class="absolute top-2 left-2 bg-red-600
+                                     text-white text-xl px-3 py-1
+                                     rounded-md z-10">
+                                sale
+                            </span>
+
+                            <img src="./images/dress4.jpg" alt="Product 4" class="product-image">
+
+                            <button class="heart">
+                                ♡
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                  
+
+
+                    <!-- PRODUCT 6 -->
+                    <div class="product-card">
+
+                        <div class="relative bg-gray-100 rounded-lg overflow-hidden">
+
+                            <span class="absolute top-2 left-2 bg-red-600
+                                     text-white text-xl px-3 py-1
+                                     rounded-md z-10">
+                                sale
+                            </span>
+
+                            <img src="./images/dress6.jpg" alt="Product 6" class="product-image">
+
+                            <button class="heart">
+                                ♡
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- PRODUCT 7 -->
+                    <div class="product-card">
+
+                        <div class="relative bg-gray-100 rounded-lg overflow-hidden">
+
+                            <span class="absolute top-2 left-2 bg-red-600
+                                     text-white text-xl px-3 py-1
+                                     rounded-md z-10">
+                                sale
+                            </span>
+
+                            <img src="./images/dress7.jpg" alt="Product 7" class="product-image">
+
+                            <button class="heart">
+                                ♡
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                 
+
+
+                </div>
+
+            </div>
+
+
+            <!-- RIGHT ARROW -->
+            <button id="mostWantedNext" class="absolute right-0 top-1/2 -translate-y-1/2 z-20
+                   bg-white border border-black rounded-full
+                   w-14 h-14 text-3xl">
+                ❯
+            </button>
+
+        </div>
+
+    </section>
+
+    <!--Banner -->
+
+    <section class="bg-gray-900 mx-5 my-10 p-8 md:p-12">
+
+        <div class="flex flex-col md:flex-row items-center gap-10">
+
+            <!-- Image -->
+            <div class="w-full md:w-1/2">
+                <img src="./images/offer.jpg" alt="Limited Offer" class="w-full h-[350px] object-cover">
+            </div>
+
+
+            <!-- Content -->
+            <div class="w-full md:w-1/2 text-white">
+
+                <h2 class="text-5xl font-bold mb-4">
+                    Limited Offer
+                </h2>
+
+                <h3 class="text-4xl font-bold mb-4">
+                    35% OFF on this for the first 30 Customers
+                </h3>
+
+                <button class="bg-white text-black px-10 py-5
+                       rounded-xl text-xl
+                       hover:bg-gray-200">
+                    Shop Now →
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Newsletter Section -->
+
+<section class="text-center py-16 px-5">
+
+    <h2 class="text-5xl font-bold mb-6">
+        Join our News Letter
+    </h2>
+
+    <p class="text-2xl mb-8">
+        Signup for our email newspaper to get exclusive discounts, updates, and more
+    </p>
+
+    <input
+        type="email"
+        class="w-full max-w-6xl h-14 border-2 border-gray-800 px-4 outline-none"
+    >
+
+    <div class="mt-6">
+        <button
+            class="bg-gray-800 text-white px-4 py-3 rounded-xl text-2xl">
+            Subscribe →
+        </button>
+    </div>
+
+</section>
+
+<!-- Footer -->
+
+<footer class="bg-gray-900 text-white px-5 py-16">
+
+    <h2 class="text-5xl font-bold mb-6">
+        Nostra
+    </h2>
+
+    <p class="text-2xl max-w-7xl leading-relaxed mb-10">
+        The Standard chunk of Lorem ipsum used since the 1500s
+        is reproduced below for those interest
+    </p>
+
+    <!-- Social Media Icons -->
+    <div class="flex gap-12 text-4xl mb-10">
+
+        <i class="fa-brands fa-instagram"></i>
+
+        <i class="fa-brands fa-twitter"></i>
+
+        <i class="fa-brands fa-facebook"></i>
+
+    </div>
+
+    <p class="text-2xl">
+        @ 2023 Nostra.com
+    </p>
+
+</footer>
+ <script src="index.js"></script>
+</body>
+
+</html>
